@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="simon_primary">#FF2EE6C7</color>
+    <color name="simon_on_primary">#FF04201C</color>
+    <color name="simon_primary_container">#FF134E48</color>
+    <color name="simon_surface">#FF050C0B</color>
+    <color name="simon_red">#FFFF5A5A</color>
+    <color name="simon_green">#FF3DDC84</color>
+    <color name="simon_blue">#FF4DB6FF</color>
+    <color name="simon_yellow">#FFFFE14D</color>
+    <color name="success">#FF3DDC84</color>
+    <color name="error">#FFFF5A5A</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ic_launcher_background">#050C0B</color>
+</resources>
