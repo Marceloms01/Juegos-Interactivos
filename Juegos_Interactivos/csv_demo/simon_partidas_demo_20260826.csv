@@ -1,0 +1,53 @@
+﻿Historial de partidas Simon ESP32
+Exportado por;profe
+Fecha;28/08/2026 18:00
+
+Usuario;Edad;Fecha_partida;Juego;Resultado;Aciertos;Fallos;Nivel_o_intentos;Duracion_ms;Duracion;Color_esperado;Color_pulsado;Detalle_sesion;Fuente
+user1;4;23/08/2026 12:02;Juego Tarjetas;Completado;5;6;11;105530;1 min 42 s;;;AH=1,1,1,1,1|AM=2,2,2,0,0|WF=0|WC=4;csv_import
+user1;4;23/08/2026 12:08;Juego Tarjetas;Completado;5;6;11;155498;1 min 46 s;;;AH=1,1,1,1,1|AM=2,2,0,0,2|WF=0|WC=1;csv_import
+user1;4;23/08/2026 12:14;Juego Tarjetas;Completado;5;6;11;103392;2 min 7 s;;;AH=1,1,1,1,1|AM=0,2,0,2,2|WF=4|WC=2;csv_import
+user1;4;23/08/2026 12:21;Juego Tarjetas;Completado;5;4;9;138881;1 min 52 s;;;AH=1,1,1,1,1|AM=2,0,2,0,0|WF=2|WC=4;csv_import
+user2;6;23/08/2026 18:02;Juego Simón Dice;Detenido;1;3;2;91315;1 min 31 s;Blanco;Amarillo;"LD=1,1,1,-1,-1,1;2,42,3,4,3,0";csv_import
+user2;6;23/08/2026 18:08;Juego Tarjetas;Completado;5;3;8;110570;2 min 9 s;;;AH=1,1,1,1,1|AM=0,2,0,1,0|WF=1|WC=4;csv_import
+user2;6;23/08/2026 18:14;Juego Tarjetas;Completado;5;1;6;147413;1 min 33 s;;;AH=1,1,1,1,1|AM=1,0,0,0,0|WF=0|WC=2;csv_import
+user2;6;23/08/2026 18:21;Juego Simón Dice;Completado;4;0;4;144623;2 min 24 s;;;"LD=1,4,1,-1,-1,1;2,42,1,-1,-1,1;3,020,1,-1,-1,1;4,2334,1,-1,-1,1";csv_import
+user3;6;24/08/2026 12:02;Juego Simón Dice;Completado;4;1;4;101553;1 min 41 s;;;"LD=1,0,1,-1,-1,1;2,32,1,-1,-1,1;3,031,1,-1,-1,1;4,4111,1,-1,-1,1";csv_import
+user3;6;24/08/2026 12:08;Juego Tarjetas;Completado;5;6;11;132629;2 min 33 s;;;AH=1,1,1,1,1|AM=2,0,2,2,0|WF=0|WC=2;csv_import
+user3;6;24/08/2026 12:14;Juego Tarjetas;Completado;5;3;8;124024;1 min 44 s;;;AH=1,1,1,1,1|AM=0,2,0,1,0|WF=1|WC=2;csv_import
+user3;6;24/08/2026 12:21;Juego Tarjetas;Completado;5;3;8;153835;1 min 54 s;;;AH=1,1,1,1,1|AM=0,0,0,2,1|WF=3|WC=2;csv_import
+user4;8;24/08/2026 18:02;Juego Tarjetas;Completado;5;2;7;119841;2 min 38 s;;;AH=1,1,1,1,1|AM=0,0,0,0,2|WF=4|WC=0;csv_import
+user4;8;24/08/2026 18:08;Juego Tarjetas;Completado;5;1;6;94348;2 min 29 s;;;AH=1,1,1,1,1|AM=0,1,0,0,0|WF=1|WC=4;csv_import
+user4;8;24/08/2026 18:14;Juego Simón Dice;Completado;4;0;4;120072;2 min 0 s;;;"LD=1,0,1,-1,-1,1;2,31,1,-1,-1,1;3,002,1,-1,-1,1;4,0014,1,-1,-1,1";csv_import
+user4;8;24/08/2026 18:21;Juego Simón Dice;Completado;4;0;4;152481;2 min 32 s;;;"LD=1,1,1,-1,-1,1;2,40,1,-1,-1,1;3,142,1,-1,-1,1;4,4143,1,-1,-1,1";csv_import
+user2;6;25/08/2026 12:02;Juego Simón Dice;Detenido;2;3;3;53998;53 s;Rojo;Blanco;"LD=1,0,1,-1,-1,1;2,04,1,-1,-1,1;3,003,3,0,4,0";csv_import
+user2;6;25/08/2026 12:08;Juego Simón Dice;Completado;4;0;4;109572;1 min 49 s;;;"LD=1,3,1,-1,-1,1;2,21,1,-1,-1,1;3,224,1,-1,-1,1;4,2113,1,-1,-1,1";csv_import
+user2;6;25/08/2026 12:14;Juego Simón Dice;Completado;4;0;4;151609;2 min 31 s;;;"LD=1,1,1,-1,-1,1;2,24,1,-1,-1,1;3,343,1,-1,-1,1;4,1103,1,-1,-1,1";csv_import
+user2;6;25/08/2026 12:21;Juego Tarjetas;Completado;5;1;6;142098;1 min 48 s;;;AH=1,1,1,1,1|AM=0,0,0,0,1|WF=4|WC=3;csv_import
+user1;4;25/08/2026 18:02;Juego Simón Dice;Detenido;1;3;2;95409;1 min 35 s;Blanco;Amarillo;"LD=1,2,1,-1,-1,1;2,04,3,4,3,0";csv_import
+user1;4;25/08/2026 18:08;Juego Simón Dice;Detenido;1;3;2;71839;1 min 11 s;Rojo;Azul;"LD=1,2,1,-1,-1,1;2,40,3,0,2,0";csv_import
+user1;4;25/08/2026 18:14;Juego Tarjetas;Completado;5;0;5;114629;1 min 33 s;;;AH=1,1,1,1,1|AM=0,0,0,0,0|WF=-1|WC=-1;csv_import
+user1;4;25/08/2026 18:21;Juego Tarjetas;Completado;5;3;8;148287;1 min 51 s;;;AH=1,1,1,1,1|AM=2,1,0,0,0|WF=1|WC=4;csv_import
+user4;8;26/08/2026 12:02;Juego Tarjetas;Completado;5;0;5;102772;2 min 23 s;;;AH=1,1,1,1,1|AM=0,0,0,0,0|WF=-1|WC=-1;csv_import
+user4;8;26/08/2026 12:08;Juego Simón Dice;Completado;4;1;4;168518;2 min 48 s;;;"LD=1,4,1,-1,-1,1;2,02,1,-1,-1,1;3,333,1,-1,-1,1;4,4033,1,-1,-1,1";csv_import
+user4;8;26/08/2026 12:14;Juego Tarjetas;Completado;5;0;5;96728;2 min 4 s;;;AH=1,1,1,1,1|AM=0,0,0,0,0|WF=-1|WC=-1;csv_import
+user4;8;26/08/2026 12:21;Juego Simón Dice;Completado;4;1;4;137038;2 min 17 s;;;"LD=1,4,1,-1,-1,1;2,11,1,-1,-1,1;3,110,1,-1,-1,1;4,4120,1,-1,-1,1";csv_import
+user3;6;26/08/2026 18:02;Juego Tarjetas;Completado;5;3;8;98263;2 min 21 s;;;AH=1,1,1,1,1|AM=2,1,0,0,0|WF=1|WC=0;csv_import
+user3;6;26/08/2026 18:08;Juego Tarjetas;Completado;5;2;7;124817;1 min 36 s;;;AH=1,1,1,1,1|AM=0,0,0,2,0|WF=3|WC=1;csv_import
+user3;6;26/08/2026 18:14;Juego Simón Dice;Completado;4;1;4;148314;2 min 28 s;;;"LD=1,0,1,-1,-1,1;2,32,1,-1,-1,1;3,111,1,-1,-1,1;4,3142,1,-1,-1,1";csv_import
+user3;6;26/08/2026 18:21;Juego Tarjetas;Completado;5;2;7;120665;2 min 39 s;;;AH=1,1,1,1,1|AM=0,2,0,0,0|WF=1|WC=3;csv_import
+user1;4;27/08/2026 12:02;Juego Simón Dice;Completado;4;0;4;130037;2 min 10 s;;;"LD=1,1,1,-1,-1,1;2,41,1,-1,-1,1;3,411,1,-1,-1,1;4,4443,1,-1,-1,1";csv_import
+user1;4;27/08/2026 12:08;Juego Simón Dice;Completado;4;1;4;120555;2 min 0 s;;;"LD=1,0,1,-1,-1,1;2,33,1,-1,-1,1;3,210,1,-1,-1,1;4,4010,1,-1,-1,1";csv_import
+user1;4;27/08/2026 12:14;Juego Tarjetas;Completado;5;5;10;99739;2 min 28 s;;;AH=1,1,1,1,1|AM=1,2,0,0,2|WF=0|WC=4;csv_import
+user1;4;27/08/2026 12:21;Juego Simón Dice;Completado;4;0;4;110961;1 min 50 s;;;"LD=1,3,1,-1,-1,1;2,03,1,-1,-1,1;3,043,1,-1,-1,1;4,4014,1,-1,-1,1";csv_import
+user3;6;27/08/2026 18:02;Juego Tarjetas;Completado;5;0;5;103993;1 min 41 s;;;AH=1,1,1,1,1|AM=0,0,0,0,0|WF=-1|WC=-1;csv_import
+user3;6;27/08/2026 18:08;Juego Simón Dice;Completado;4;0;4;147139;2 min 27 s;;;"LD=1,0,1,-1,-1,1;2,40,1,-1,-1,1;3,324,1,-1,-1,1;4,0104,1,-1,-1,1";csv_import
+user3;6;27/08/2026 18:14;Juego Tarjetas;Completado;5;0;5;133028;1 min 53 s;;;AH=1,1,1,1,1|AM=0,0,0,0,0|WF=-1|WC=-1;csv_import
+user3;6;27/08/2026 18:21;Juego Simón Dice;Detenido;1;3;2;70154;1 min 10 s;Azul;Verde;"LD=1,3,1,-1,-1,1;2,20,3,2,1,0";csv_import
+user2;6;28/08/2026 12:02;Juego Tarjetas;Completado;5;2;7;91986;1 min 34 s;;;AH=1,1,1,1,1|AM=0,0,2,0,0|WF=2|WC=1;csv_import
+user2;6;28/08/2026 12:08;Juego Tarjetas;Completado;5;0;5;98666;1 min 53 s;;;AH=1,1,1,1,1|AM=0,0,0,0,0|WF=-1|WC=-1;csv_import
+user2;6;28/08/2026 12:14;Juego Simón Dice;Completado;4;0;4;123993;2 min 3 s;;;"LD=1,1,1,-1,-1,1;2,02,1,-1,-1,1;3,410,1,-1,-1,1;4,1343,1,-1,-1,1";csv_import
+user2;6;28/08/2026 12:21;Juego Simón Dice;Completado;4;0;4;156790;2 min 36 s;;;"LD=1,3,1,-1,-1,1;2,00,1,-1,-1,1;3,443,1,-1,-1,1;4,1421,1,-1,-1,1";csv_import
+user4;8;28/08/2026 18:02;Juego Simón Dice;Completado;4;0;4;122725;2 min 2 s;;;"LD=1,3,1,-1,-1,1;2,10,1,-1,-1,1;3,021,1,-1,-1,1;4,3401,1,-1,-1,1";csv_import
+user4;8;28/08/2026 18:08;Juego Simón Dice;Completado;4;0;4;114592;1 min 54 s;;;"LD=1,0,1,-1,-1,1;2,12,1,-1,-1,1;3,222,1,-1,-1,1;4,1040,1,-1,-1,1";csv_import
+user4;8;28/08/2026 18:14;Juego Simón Dice;Completado;4;0;4;149270;2 min 29 s;;;"LD=1,3,1,-1,-1,1;2,00,1,-1,-1,1;3,423,1,-1,-1,1;4,4102,1,-1,-1,1";csv_import
+user4;8;28/08/2026 18:21;Juego Tarjetas;Completado;5;0;5;158361;2 min 20 s;;;AH=1,1,1,1,1|AM=0,0,0,0,0|WF=-1|WC=-1;csv_import
